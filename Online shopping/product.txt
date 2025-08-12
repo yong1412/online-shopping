@@ -1,0 +1,15 @@
+I0001|iPhone 15 Pro Max|5499.00|3|iOS|256|8|4422|Natural Titanium
+I0002|iPhone 15|4299.00|5|iOS|128|6|3349|Pink
+I0003|iPhone SE (3rd Gen)|1999.00|8|iOS|64|4|2018|Red
+I0004|iPhone 14 Pro|4599.00|4|iOS|128|6|3200|Space Black
+I0005|iPhone 13|3499.00|6|iOS|128|4|3240|Blue
+O0001|Oppo Find X7 Ultra|3999.00|-1|Android|512|16|5000|Black
+O0002|Oppo Reno11 Pro|1899.00|8|Android|256|12|4600|Purple
+O0003|Oppo A98 5G|999.00|12|Android|256|8|5000|Blue
+O0004|Oppo F25 Pro 5G|1299.00|10|Android|128|8|5000|Blue
+O0005|Oppo A78|799.00|15|Android|128|8|5000|Green
+S0002|JKJK|3999.00|5|Android|256|8|4000|Amber Yellow
+S0003|Samsung Galaxy A55|1699.00|10|Android|128|8|5000|Navy Blue
+S0004|Samsung Galaxy Z Fold5|7999.00|2|Android|512|12|4400|Phantom Black
+S0005|Samsung Galaxy M14 5G|899.00|15|Android|128|6|6000|Dark Blue
+S0006|San|1234.00|2|Android|128|8|2000|Black

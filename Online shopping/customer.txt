@@ -1,0 +1,6 @@
+CU001|Kai Quan|M|0142461428|111|5, Taman Bina, Tanjong Malim, 35900, Perak.|050309
+CU002|Jeremy|F|0173345566|jeremy321|12, Jalan Mawar, Ipoh, 31400, Perak.|950422
+CU003|Jason Lee|M|0164422331|jason88|8, Taman Hijau, Kuala Lumpur, 56000, WP Kuala Lumpur.|991114
+CU004|Nur Aina Rahman|F|0116677889|aina007|3, Jalan Setia, Shah Alam, 40100, Selangor.|040718
+CU005|Lim Wei Jie|M|0185566770|limpass|45, Taman Sentosa, Melaka, 75100, Melaka.|880305
+CU006|yong|M|0142461428|111|5, Taman Bina, Tanjong Malim, 35900, Perak.|050309

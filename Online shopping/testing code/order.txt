@@ -1,0 +1,2 @@
+OD001|CU001|O0003|2025-08-08|Pending|TnG eWallet|8
+OD002|CU001|S0006|2025-08-08|Processing|TnG eWallet|1
